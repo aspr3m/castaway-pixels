@@ -1,27 +1,37 @@
 # Third-party notices – Castaway Pixels
 
-Castaway Pixels includes the following third-party software. Each component is distributed under its own license.
+Castaway Pixels includes the following third-party software. Each component is distributed under its own license. The full license texts are installed with Castaway Pixels in the `licenses` folder (e.g. `C:\Program Files\CastawayPixels\licenses`).
 
 | Component | Version | License | Used for | File(s) |
 |---|---|---|---|---|
 | [MonoGame](https://www.monogame.net/) (MonoGame.Framework.DesktopGL) | 3.8.2.1105 | Microsoft Public License (MS-PL) | Graphics, window, game loop | inside `CastawayPixels.scr` |
 | [SDL2](https://www.libsdl.org/) (via MonoGame.Library.SDL) | 2.26.5 | zlib | Window and input (used by MonoGame) | `SDL2.dll` |
 | [NVorbis](https://github.com/NVorbis/NVorbis) | 0.10.4 | MIT | Ogg Vorbis decoding (dependency of MonoGame; not used for sound) | inside `CastawayPixels.scr` |
-| [OpenAL Soft](https://openal-soft.org/) (shipped with MonoGame) | as bundled with MonoGame 3.8.2.1105 | GNU LGPL | Audio (dependency of MonoGame; the screensaver plays no sound) | `soft_oal.dll` |
+| [.NET runtime and Windows Desktop runtime](https://github.com/dotnet) | 10.0 | MIT (with Microsoft's third-party notices) | Runs the program; included so .NET doesn't have to be installed | inside `CastawayPixels.scr` |
+| [OpenAL Soft](https://openal-soft.org/) (shipped with MonoGame) | 1.18.1 | GNU Library General Public License v2 (LGPL) | Audio (dependency of MonoGame; the screensaver plays no sound) | `soft_oal.dll` |
 
-## OpenAL Soft (LGPL)
+## OpenAL Soft – GNU Library General Public License v2
 
-`soft_oal.dll` is OpenAL Soft, licensed under the GNU Lesser/Library General Public License. It is shipped unmodified
-as a separate dynamic library and can be replaced by the user with another compatible build of OpenAL Soft. The source
-code is available at <https://github.com/kcat/openal-soft>.
+`soft_oal.dll` is OpenAL Soft 1.18.1, licensed under the GNU Library General Public License, version 2. It is
+shipped unmodified, exactly as distributed with MonoGame 3.8.2.1105, as a separate dynamic library. You may replace
+it with another compatible build of OpenAL Soft. The source code for this version is available at
+<https://github.com/kcat/openal-soft/tree/openal-soft-1.18.1>.
 
-The full license text is the file COPYING in the OpenAL Soft source code: <https://github.com/kcat/openal-soft/blob/master/COPYING>.
+Full license text: `licenses/OpenAL-Soft-COPYING.txt`.
+
+## .NET – MIT License
+
+The .NET runtime and Windows Desktop runtime – Copyright © .NET Foundation and Contributors. They also include
+third-party components listed in Microsoft's own notices.
+
+Full license texts: `licenses/dotnet-runtime-*-LICENSE.txt`, `licenses/dotnet-runtime-*-THIRD-PARTY-NOTICES.txt` and
+`licenses/dotnet-windowsdesktop-*-LICENSE.txt`.
 
 ## MonoGame – Microsoft Public License (MS-PL)
 
-Copyright © The MonoGame Team. <https://github.com/MonoGame/MonoGame>
+MonoGame – Copyright © 2009-2026 MonoGame Foundation, Inc. <https://github.com/MonoGame/MonoGame>
 
-The full text of the Microsoft Public License is available at <https://opensource.org/license/ms-pl-html>.
+Full license text: `licenses/MonoGame-LICENSE.txt`.
 
 ## SDL2 – zlib license
 
