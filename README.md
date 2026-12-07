@@ -47,7 +47,7 @@ endorsed by or connected to Sierra, Dynamix or the rights holders of Johnny Cast
 **Windows SmartScreen:** the installer isn't code-signed yet, so Windows may say it “protected your PC”.
 Click **More info** → **Run anyway**.
 
-You'll find the settings (theme, palm trees, detail level, day length, tides and more) under
+You'll find the settings (theme, palm trees, day length, tides and more) under
 *Settings → Personalization → Lock screen → Screen saver* in Windows.
 
 ## Updates
