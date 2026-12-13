@@ -2,70 +2,131 @@
 
 # Castaway Pixels
 
-A pixel-art screensaver for Windows with a 90s soul: a tiny island, a couple of palm trees and a castaway trying to
-make the days go by. Day and night follow your clock, the tide comes and goes, and every now and then something
-happens – a message in a bottle, circling sharks, a whale out at sea, a storm, the northern lights or a visiting
-UFO. With several monitors (or one ultrawide) every screen gets its own island, and the neighbours send each other
-bottles and smoke signals.
+**A tiny island that keeps on living while you're away.**
+
+Castaway Pixels is a pixel-art screensaver for Windows with a 90s soul. A castaway, a couple of palm trees and the
+open sea, with the sun, the tide and the weather following your day. Glance at it any time and something is going
+on: a fishing trip, a storm rolling in, a whale out at sea, a crab with an attitude.
 
 <p align="center">
   <a href="https://github.com/aspr3m/castaway-pixels/releases/latest/download/CastawayPixels-Setup.exe">
     <b>⬇ Download Castaway Pixels for Windows</b>
   </a>
-  <br><sub>Free for everyone · Windows 10/11 (64-bit) · currently in beta</sub>
+  <br><sub>Free · Windows 10/11 (64-bit)</sub>
 </p>
 
-![Sharks circling the island – the castaway has fled up the palm tree](images/sharks.png)
+## Always something going on
+
+![Sharks circling the island while the castaway clings to the palm tree](images/day.png)
 <p align="center"><sub>Sharks! Time to climb.</sub></p>
 
-![Two monitors, two islands – a seagull delivers a letter to the neighbour](images/two-monitors.png)
-<p align="center"><sub>Two monitors, two islands: a seagull delivers a letter to the neighbour.</sub></p>
+![Night on the island: northern lights, and stars drawing an anchor in the sky](images/night.png)
+<p align="center"><sub>The night has a life of its own.</sub></p>
 
-![Northern lights over the island at night](images/northern-lights.png)
-<p align="center"><sub>Some nights the northern lights come out.</sub></p>
+![Two monitors, two islands: a seagull carries a letter from one island to the other](images/archipelago.png)
+<p align="center"><sub>More monitors, more islands. The neighbours keep in touch.</sub></p>
 
-## A tribute to Johnny Castaway 🌴
+## Meet the castaways
 
-This project would not exist without **Johnny Castaway** – the legendary *Screen Antics* screensaver by
-Sierra On-Line and Dynamix from 1992, where Johnny lived out his little life on a desert island on millions of
-office monitors. All of the inspiration for Castaway Pixels comes from that wonderful original.
+![Robby, Jenny, Bobby and Penny side by side on the sand](images/crew.png)
 
-Castaway Pixels is a fan-made homage, not a copy. It brings back some of the things many of us remember – the
-island, the palm tree, the castaway, the passing ships and the small everyday adventures – and adds new ones of its
-own, like tides, weather, the northern lights, multi-monitor archipelagos and new episodes. All characters,
-artwork, code and episodes are made from scratch.
+**Robby** is the one in the straw hat. He washed up on this little island and has been making the best of it ever
+since: fishing, napping in the hammock, writing SOS in the sand for ships that never seem to notice. He takes very
+good care of that hat. His rafts never get very far, but he keeps building them.
+He can't quite remember how he got here. Maybe the sea will remind him.
 
-We have nothing but respect for the original and the people who made it. Castaway Pixels is not affiliated with,
-endorsed by or connected to Sierra, Dynamix or the rights holders of Johnny Castaway. *Johnny Castaway* and
-*Screen Antics* belong to their respective owners.
+With more than one monitor, Robby gets neighbours:
+
+- **Jenny**, with a flower in her hair, is always on the island closest to his. She can't sit still: out jogging
+  in the morning, dancing at sunset.
+- **Bobby** never takes off his red cap. Nobody grills a fish like Bobby, and come sundown he raises a coconut to
+  the sunset.
+- **Penny** keeps her hair back with a hairband, even in a storm. By day she sculpts the sand, by night she watches
+  the stars.
+
+They wave, send bottles and seagull mail, and now and then drop by. With a single monitor, Robby is on his own.
+Well, almost: keep an eye on the horizon.
+
+## Leave it running
+
+Castaway Pixels is made to be glanced at, not watched. But give it a few days, and you may notice that not
+everything on the island is random. Some things wash ashore for a reason, and some moments are not quite what they
+seem.
+
+You don't have to keep an eye on it. Whatever happens while you're away, the island keeps for you, and you can
+watch it again from the screensaver settings. A **Story** tab appears there once it has begun.
+
+![The castaway scratching his head over an old sea chest that has washed ashore](images/ashore.png)
+<p align="center"><sub>Where did that come from?</sub></p>
+
+## What's on the island
+- **Your day, on the island.** Day and night follow your clock (or pick your own day length), and the tide comes
+  and goes.
+- **Weather.** Rain showers, thunderstorms, waterspouts and the odd rainbow.
+- **Life at sea.** Sharks, dolphins, whales, turtles and ships passing on the horizon.
+- **Night life.** Fireflies, glowing jellyfish, constellations, shooting stars and, some nights, the northern lights.
+- **Lots of little episodes.** Fishing, hammock naps, sandcastles, campfires, messages in bottles and the occasional
+  visitor from far, far away.
+- **Multiple monitors.** One island per screen, up to four, and the rest is open sea. An ultrawide can hold two
+  islands.
+- **Holidays.** Themes in the holidays may apply ;)
 
 ## Install
-1. Download `CastawayPixels-Setup.exe` (the link above, or from [Releases](https://github.com/aspr3m/castaway-pixels/releases)).
+1. Download `CastawayPixels-Setup.exe` (the button above, or from
+   [Releases](https://github.com/aspr3m/castaway-pixels/releases)).
 2. Run it and allow it to make changes (one administrator prompt).
 3. On the last page, tick “Use Castaway Pixels as the screensaver now”.
 
 **Windows SmartScreen:** the installer isn't code-signed yet, so Windows may say it “protected your PC”.
 Click **More info** → **Run anyway**.
 
-You'll find the settings (theme, palm trees, day length, tides and more) under
-*Settings → Personalization → Lock screen → Screen saver* in Windows.
+The settings are under *Settings → Personalization → Lock screen → Screen saver → Settings*. There you can set the
+day length and tides, frames per second, power saving and more, and preview the island in a window.
 
 ## Updates
-Open the screensaver settings and click **Se etter oppdateringer** (“Check for updates” – the settings window is
-in Norwegian for now). If there's a new version you'll see what's new and can install it with one click. Your
-settings are kept. Nothing ever updates by itself.
+Open the screensaver settings and click **Check for updates**. If there's a new version, you'll see what's new and
+can install it with one click. Your settings, and everything that has happened on the island, are kept. Nothing
+ever updates by itself.
 
 ## Uninstall
 *Settings → Apps → Installed apps → Castaway Pixels → Uninstall.*
 
+## FAQ
+**Something strange just happened on the island. Is that a bug?**
+Probably not, some things are meant to be strange. If something looks broken, though, please
+[tell us](https://github.com/aspr3m/castaway-pixels/issues).
+
+**I have five monitors. Where are the other islands?**
+There are at most four islands. The other screens show open sea, where ships, whales and storms still pass by.
+
+**Can I make the day shorter so I see the night?**
+Yes, set the day length in the settings. 0 follows your clock.
+
+**I never see the screensaver. What's wrong?**
+Windows may turn the screen off before the screensaver starts. Make the screen turn off later than the screensaver
+(*Settings → System → Power*).
+
+**Does it use a lot of power?**
+No. It runs at 30 frames per second by default and drops to 20 on battery.
+
 ## Privacy
-No tracking, no data collection. The screensaver itself never goes online. The only time Castaway Pixels talks to
-the internet is when the settings window checks GitHub for a new version (you can turn that off).
+No tracking, no data collection. The screensaver itself never goes online, and everything it remembers stays on
+your PC. The only time Castaway Pixels talks to the internet is when the settings window checks GitHub for a new
+version (you can turn that off).
 
-## Beta
-Castaway Pixels is in beta (0.9.x) on its way to 1.0. Found a bug or have an idea for a new episode? Open an
-[issue](https://github.com/aspr3m/castaway-pixels/issues) – feedback is very welcome.
+## A tribute to Johnny Castaway 🌴
+Castaway Pixels is inspired by **Johnny Castaway**, the much-loved *Screen Antics* screensaver by Sierra On-Line and
+Dynamix from 1992, where Johnny lived out his little life on a desert island on millions of office monitors.
 
-## Sharing is caring
-Castaway Pixels is free for everyone. Share it with friends, family and colleagues – a link to this page is the best
+It's a fan-made homage, not a copy. The island, the palm tree and the passing ships are a nod to the original; the
+characters, artwork, code, episodes and story are all made from scratch.
+
+We have nothing but respect for the original and the people who made it. Castaway Pixels is not affiliated with,
+endorsed by or connected to Sierra, Dynamix or the rights holders of Johnny Castaway. *Johnny Castaway* and
+*Screen Antics* belong to their respective owners.
+
+## Feedback and sharing
+Found a bug or have an idea for a new episode? Open an [issue](https://github.com/aspr3m/castaway-pixels/issues).
+
+Castaway Pixels is free for everyone. Share it with friends, family and colleagues; a link to this page is the best
 way. Just don't sell it. See [LICENSE.md](LICENSE.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
