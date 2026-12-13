@@ -104,7 +104,7 @@ Yes, set the day length in the settings. 0 follows your clock.
 
 **I never see the screensaver. What's wrong?**
 Windows may turn the screen off before the screensaver starts. Make the screen turn off later than the screensaver
-(*Settings → System → Power*).
+(*Settings → System → Power*). The screensaver settings warn you when this is the case.
 
 **Does it use a lot of power?**
 No. It runs at 30 frames per second by default and drops to 20 on battery.
