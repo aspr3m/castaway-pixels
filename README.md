@@ -6,7 +6,7 @@
 
 Castaway Pixels is a pixel-art screensaver for Windows with a 90s soul. A castaway, a couple of palm trees and the
 open sea, with the sun, the tide and the weather following your day. Glance at it any time and something is going
-on: a fishing trip, a storm rolling in, a whale out at sea, a crab with an attitude.
+on: a fishing trip, a storm rolling in, a whale out at sea, a crab with an attitude, a ukulele by the fire.
 
 <p align="center">
   <a href="https://github.com/aspr3m/castaway-pixels/releases/latest/download/CastawayPixels-Setup.exe">
@@ -20,7 +20,7 @@ on: a fishing trip, a storm rolling in, a whale out at sea, a crab with an attit
 ![Sharks circling the island while the castaway clings to the palm tree](images/day.png)
 <p align="center"><sub>Sharks! Time to climb.</sub></p>
 
-![Night on the island: northern lights, and stars drawing an anchor in the sky](images/night.png)
+![Night on the island: the castaway hums under the northern lights while the stars draw an anchor in the sky](images/night.png)
 <p align="center"><sub>The night has a life of its own.</sub></p>
 
 ![Two monitors, two islands: a seagull carries a letter from one island to the other](images/archipelago.png)
@@ -38,11 +38,11 @@ He can't quite remember how he got here. Maybe the sea will remind him.
 With more than one monitor, Robby gets neighbours:
 
 - **Jenny**, with a flower in her hair, is always on the island closest to his. She can't sit still: out jogging
-  in the morning, dancing at sunset.
+  in the morning, dancing at sunset, and after dark the fireflies join in.
 - **Bobby** never takes off his red cap. Nobody grills a fish like Bobby, and come sundown he raises a coconut to
   the sunset.
 - **Penny** keeps her hair back with a hairband, even in a storm. By day she sculpts the sand, by night she watches
-  the stars.
+  the stars through a telescope she made from bamboo and the bottom of a bottle.
 
 They wave, send bottles and seagull mail, and now and then drop by. With a single monitor, Robby is on his own.
 Well, almost: keep an eye on the horizon.
@@ -51,22 +51,27 @@ Well, almost: keep an eye on the horizon.
 
 Castaway Pixels is made to be glanced at, not watched. But give it a few days, and you may notice that not
 everything on the island is random. Some things wash ashore for a reason, and some moments are not quite what they
-seem.
+seem. The whole story is there now, and it takes its time: a little now and then, over weeks rather than hours.
 
 You don't have to keep an eye on it. Whatever happens while you're away, the island keeps for you, and you can
-watch it again from the screensaver settings. A **Story** tab appears there once it has begun.
+watch it again from the screensaver settings. A **Story** tab appears there once it has begun, and there you can also
+start over from the first day.
 
-![The castaway scratching his head over an old sea chest that has washed ashore](images/ashore.png)
+![The castaway wondering about an old sea chest that has washed ashore, beside a wooden sign with three marks carved in it](images/ashore.png)
 <p align="center"><sub>Where did that come from?</sub></p>
 
 ## What's on the island
 - **Your day, on the island.** Day and night follow your clock (or pick your own day length), and the tide comes
   and goes.
-- **Weather.** Rain showers, thunderstorms, waterspouts and the odd rainbow.
-- **Life at sea.** Sharks, dolphins, whales, turtles and ships passing on the horizon.
-- **Night life.** Fireflies, glowing jellyfish, constellations, shooting stars and, some nights, the northern lights.
-- **Lots of little episodes.** Fishing, hammock naps, sandcastles, campfires, messages in bottles and the occasional
-  visitor from far, far away.
+- **Weather.** Rain showers, thunderstorms, waterspouts and the odd rainbow. Hold on to your hat.
+- **Life at sea.** Sharks, dolphins, whales and ships passing on the horizon. If you're lucky, a turtle comes ashore
+  to lay her eggs, and some nights later they hatch.
+- **Long evenings.** Crabs that sway to the ukulele, shadow theatre by the fire, and small lights set adrift for
+  whoever is out there.
+- **Night life.** Fireflies, glowing jellyfish, constellations, shooting stars, a comet now and then and, some nights,
+  the northern lights. The moon follows the real one.
+- **Dozens of little episodes.** Fishing (for boots, mostly), hammock naps, sandcastles, campfires, messages in bottles
+  and the occasional visitor from far, far away.
 - **Multiple monitors.** One island per screen, up to four, and the rest is open sea. An ultrawide can hold two
   islands.
 - **Holidays.** Themes in the holidays may apply ;)
@@ -108,6 +113,10 @@ Windows may turn the screen off before the screensaver starts. Make the screen t
 
 **Does it use a lot of power?**
 No. It runs at 30 frames per second by default and drops to 20 on battery.
+
+**Is it kind to OLED screens?**
+It tries to be: the whole picture drifts slowly by a few pixels, so nothing stands still for long. Letting Windows turn
+the screen off after a while is still the best protection.
 
 ## Privacy
 No tracking, no data collection. The screensaver itself never goes online, and everything it remembers stays on
